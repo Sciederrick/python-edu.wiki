@@ -4,7 +4,7 @@ Python was created in the late 1980s by Guido van Rossum, a Dutch programmer, as
 
 He named the language after "Monty Python's Flying Circus," a British comedy show he enjoyed, aiming to reflect the fun and approachable nature he wanted the language to embody. Python gained popularity because of its simple syntax, making it accessible to beginners, while still being versatile enough for advanced users in fields like web development, data science, and automation. Over time, Python evolved into one of the most widely used programming languages, thanks to its readability, flexibility, and large supportive community.
 
-![founder of Python programming language](GuidoVanRossum.webp)
+![founder of Python programming language](https://github.com/Sciederrick/python-edu/blob/main/guido-van-rossum.webp)
 
 
 Python is a dynamic, interpreted (bytecode-compiled) language. There are no type declarations of variables, parameters, functions, or methods in source code. 
