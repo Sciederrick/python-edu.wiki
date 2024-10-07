@@ -24,11 +24,6 @@
 
 ---
 
-<p align="center">
-💬 **Have any questions? Feel free to reach out!**  
-<a href="mailto:your-email@example.com">your-email@example.com</a>
-</p>
-
 <div align="center">
  <a href="https://your-personal-website.com"><img src="https://img.shields.io/badge/Website-Visit%20My%20Website-blue?style=social&logo=internet-explorer" alt="Visit My Website"></a>
   <a href="https://github.com/Sciederrick"><img src="https://img.shields.io/github/followers/your-github?style=social" alt="GitHub Follow"></a>
