@@ -80,7 +80,7 @@ Python has a built-in string class named `str` with many handy features.
 - s.find('other')
 - s.replace('old', 'new')
 - s.split('delim')
-- s.join(list)
+- delimiter.join(list)
 
 
 ```python
