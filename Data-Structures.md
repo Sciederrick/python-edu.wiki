@@ -535,7 +535,7 @@ Fixed size, immutable grouping of elements
   ## ['APPLE', 'BANANA']
 ```
 
-## Problem
+## Exercise 1
 
 ### Reverse Vowels in a String
 
@@ -565,4 +565,151 @@ The vowels in s are ['I', 'e', 'e', 'A']. On reversing the vowels, `s` becomes `
 **Constraints:**
 
 1 <= s.length <= 3 * 105
-s consist of printable ASCII characters.
+
+s consist of printable ASCII characters.Problem
+
+## 4. Dict
+
+Key/value hash table structure where `dict = {key1:value1, key2:value2}`.
+
+![](https://github.com/Sciederrick/python-edu/blob/main/python-dict.png)
+
+Keys should be immutable (strings, tuples, numbers).
+
+Keys appear in arbitrary order.
+
+Great for retrieval performance when you know the identifier/key for the resource (O(1)).
+
+
+```python
+  ## Can build up a dict by starting with the empty dict {}
+  ## and storing key/value pairs into the dict like this:
+  ## dict[key] = value-for-that-key
+  dict = {}
+  dict['a'] = 'alpha'
+  dict['g'] = 'gamma'
+  dict['o'] = 'omega'
+
+  print(dict) ## {'a': 'alpha', 'o': 'omega', 'g': 'gamma'}
+
+  print(dict['a'])     ## Simple lookup, returns 'alpha'
+  dict['a'] = 6       ## Put new key/value into dict
+  'a' in dict         ## True
+  ## print(dict['z'])                  ## Throws KeyError
+  if 'z' in dict: print(dict['z'])     ## Avoid KeyError
+  print(dict.get('z'))  ## None (instead of KeyError)
+```
+
+    {'a': 'alpha', 'g': 'gamma', 'o': 'omega'}
+    alpha
+    None
+
+
+
+```python
+  ## By default, iterating over a dict iterates over its keys.
+  ## Note that the keys are in a random order.
+  for key in dict:
+    print(key)
+  ## prints a g o
+
+  ## Exactly the same as above
+  for key in dict.keys():
+    print(key)
+
+  ## Get the .keys() list:
+  print(dict.keys())  ## dict_keys(['a', 'o', 'g'])
+
+  ## Likewise, there's a .values() list of values
+  print(dict.values())  ## dict_values(['alpha', 'omega', 'gamma'])
+
+  ## Common case -- loop over the keys in sorted order,
+  ## accessing each key/value
+  for key in sorted(dict.keys()):
+    print(key, dict[key])
+
+  ## .items() is the dict expressed as (key, value) tuples
+  print(dict.items())  ##  dict_items([('a', 'alpha'), ('o', 'omega'), ('g', 'gamma')])
+
+  ## This loop syntax accesses the whole dict by looping
+  ## over the .items() tuple list, accessing one (key, value)
+  ## pair on each iteration.
+  for k, v in dict.items(): print(k, '>', v)
+  ## a > alpha    o > omega     g > gamma
+```
+
+    a
+    g
+    o
+    a
+    g
+    o
+    dict_keys(['a', 'g', 'o'])
+    dict_values([6, 'gamma', 'omega'])
+    a 6
+    g gamma
+    o omega
+    dict_items([('a', 6), ('g', 'gamma'), ('o', 'omega')])
+    a > 6
+    g > gamma
+    o > omega
+
+
+
+```python
+  # Dict Formatting
+  h = {}
+  h['word'] = 'garfield'
+  h['count'] = 42
+  s = 'I want %(count)d copies of %(word)s' % h  # %d for int, %s for string
+  # 'I want 42 copies of garfield'
+```
+
+
+```python
+  # Del
+  var = 6
+  del var  # var no more!
+
+  list = ['a', 'b', 'c', 'd']
+  del list[0]     ## Delete first element
+  del list[-2:]   ## Delete last two elements
+  print(list)      ## ['b']
+
+  dict = {'a':1, 'b':2, 'c':3}
+  del dict['b']   ## Delete 'b' entry
+  print(dict)      ## {'a':1, 'c':3}
+```
+
+    ['b']
+    {'a': 1, 'c': 3}
+
+
+## Exercise 2
+
+Given an array of integers arr, return true if the number of occurrences of each value in the array is unique or false otherwise.
+ 
+
+**Example 1:**
+
+**Input:** `arr = [1,2,2,1,1,3]`
+**Output:** `true`
+
+**Explanation:** The value 1 has 3 occurrences, 2 has 2 and 3 has 1. No two values have the same number of occurrences.
+    
+**Example 2:**
+
+**Input:** `arr = [1,2]`
+**Output:** `false`
+
+**Example 3:**
+
+**Input:** `arr = [-3,0,1,-3,1,1,1,-3,10,0]`
+**Output:** `true` 
+
+**Constraints:**
+
+1 <= arr.length <= 1000
+
+-1000 <= arr[i] <= 1000
+
