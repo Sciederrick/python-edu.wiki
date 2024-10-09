@@ -243,6 +243,8 @@ Constraints:
 s contains English letters (upper-case and lower-case), digits, and spaces ' '.
 There is at least one word in s.
 
+```
+
 **Solution**
 
 ```python
@@ -256,8 +258,6 @@ There is at least one word in s.
         s.reverse()
 
         return ' '.join(s)
-```
-
 ```
 
 ## 2. Lists
