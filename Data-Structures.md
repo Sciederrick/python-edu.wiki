@@ -242,6 +242,22 @@ Constraints:
 1 <= s.length <= 104
 s contains English letters (upper-case and lower-case), digits, and spaces ' '.
 There is at least one word in s.
+
+**Solution**
+
+```python
+    def reverse_words(s):
+        """
+        :type s: str
+        :rtype: str
+        """
+
+        s = s.split()
+        s.reverse()
+
+        return ' '.join(s)
+```
+
 ```
 
 ## 2. Lists
