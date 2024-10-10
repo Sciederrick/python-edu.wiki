@@ -1,6 +1,5 @@
-<div style="width: 100%; object-fit:cover">
-  <img src="https://github.com/Sciederrick/python-edu/blob/main/capstone-project-header-image.jpg" width="100%"/>
-</div>
+<img src="https://github.com/Sciederrick/python-edu/blob/main/capstone-project-header-image.jpg" width="100%" style="object-fit:cover;"/>
+
 
 # Project Brief: Expense Tracker in Python
 
