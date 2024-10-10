@@ -1,6 +1,6 @@
 # Python Overview
 
-![Author of Python, Guido Van Rossum](https://github.com/Sciederrick/python-edu/blob/main/guido-van-rossum.webp)
+<img src="https://github.com/Sciederrick/python-edu/blob/main/guido-van-rossum.jpeg" width="100%" style="object-fit: cover;"/>
 
 
 Python was created in the late 1980s by Guido van Rossum, a Dutch programmer, as a successor to the ABC programming language, which had limitations in handling system tasks. Guido wanted to create a language that was easy to read and write while still powerful enough for various tasks. He began working on Python as a hobby project during the Christmas holidays of 1989 and released the first version, Python 0.9.0, in February 1991.
