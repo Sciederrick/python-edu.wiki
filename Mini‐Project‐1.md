@@ -1,5 +1,6 @@
 <img src="https://github.com/Sciederrick/python-edu/blob/main/rock-paper-scissors-mini-project.webp" width="100%" style="object-fit: cover;"/>
 
+# Rock-Paper-Scissors
 
 ```Python
 import random
