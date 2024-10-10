@@ -1,4 +1,4 @@
-<img src="https://github.com/Sciederrick/python-edu/blob/main/capstone-project-header-image.jpg" width="100%">
+<img src="https://github.com/Sciederrick/python-edu/blob/main/capstone-project-header-image.jpg" width="100%" style="object-fit: cover"/>
 
 # Project Brief: Expense Tracker in Python
 
