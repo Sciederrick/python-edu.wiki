@@ -8,9 +8,9 @@ This project will guide you through building a simple Python application that tr
 **Objective:** Build a command-line application to log, view, and summarize daily expenses.
 
 **Features:**
-**Log Expenses:** The user can input the name of the item, amount spent, and date.
-**View Expenses:** The user can view a list of all expenses they’ve logged.
-**Summarize Expenses:** The user can see the total amount spent over a specific period (e.g., daily, weekly, or monthly).
+- **Log Expenses:** The user can input the name of the item, amount spent, and date.
+- **View Expenses:** The user can view a list of all expenses they’ve logged.
+- **Summarize Expenses:** The user can see the total amount spent over a specific period (e.g., daily, weekly, or monthly).
 
 **Core Concepts Covered:**
 - Variables and Data Types (strings, integers)
@@ -70,8 +70,8 @@ if __name__ == "__main__":
 ```
 
 **Next Steps**
-**Save to a file:** Implement a feature to save expenses to a file (`expenses.txt`) so that they persist between sessions.
-**Load from a file:** Load the expenses from a file when the program starts.
+- **Save to a file:** Implement a feature to save expenses to a file (`expenses.txt`) so that they persist between sessions.
+- **Load from a file:** Load the expenses from a file when the program starts.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -80,14 +80,14 @@ if __name__ == "__main__":
 **Objective:** Enhance the application by saving and loading expense data from a file, ensuring that data persists between sessions.
 
 **New Features:**
-**Save Expenses to File:** Store each logged expense in a text file (`expenses.txt`).
-**Load Expenses from File:** When the program starts, load existing expenses from the file into memory.
-**Delete an Expense:** Allow users to delete an expense by selecting it from the list.
+- **Save Expenses to File:** Store each logged expense in a text file (`expenses.txt`).
+- **Load Expenses from File:** When the program starts, load existing expenses from the file into memory.
+- **Delete an Expense:** Allow users to delete an expense by selecting it from the list.
 
 **Core Concepts Covered:**
-File handling: Reading from and writing to files.
-Error handling (e.g., handling invalid inputs, missing files).
-Refactoring code into functions for better organization.
+- File handling: Reading from and writing to files.
+- Error handling (e.g., handling invalid inputs, missing files).
+- Refactoring code into functions for better organization.
 
 **Sample Code Snippet for File Handling:**
 
@@ -130,10 +130,10 @@ if __name__ == "__main__":
 **Objective:** Transform the command-line application into a desktop application using Tkinter, a Python GUI library.
 
 **New Features:**
-**User Interface:** Create a window with buttons for logging expenses, viewing them, and summarizing them.
-**Input Fields:** Replace text input with entry fields for logging expenses.
-**Expense Table:** Display the list of expenses in a table format.
-**Summary:** Show the total expenses in a label when clicked.
+- **User Interface:** Create a window with buttons for logging expenses, viewing them, and summarizing them.
+- **Input Fields:** Replace text input with entry fields for logging expenses.
+- **Expense Table:** Display the list of expenses in a table format.
+- **Summary:** Show the total expenses in a label when clicked.
 
 **Core Concepts Covered:**
 - Event-driven programming
@@ -213,11 +213,11 @@ root.mainloop()
 **Objective:** Add a proper database (SQLite) to store expenses, enabling advanced data queries and data persistence.
 
 **New Features:**
-**Database Integration:** Use SQLite to store expenses, instead of saving them in a text file.
-**Advanced Queries:** Allow users to filter expenses by date, category, or amount.
-**Monthly Budgeting:** Add features to set a monthly budget and warn users when they’re close to exceeding it.
+- **Database Integration:** Use SQLite to store expenses, instead of saving them in a text file.
+- **Advanced Queries:** Allow users to filter expenses by date, category, or amount.
+- **Monthly Budgeting:** Add features to set a monthly budget and warn users when they’re close to exceeding it.
 
 **Core Concepts Covered:**
-Introduction to databases and SQL queries.
-Integrating SQLite with Python.
-Structuring a more complex application with multiple files and modules.
+- Introduction to databases and SQL queries.
+- Integrating SQLite with Python.
+- Structuring a more complex application with multiple files and modules.
