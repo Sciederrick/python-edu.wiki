@@ -1,4 +1,4 @@
-![](https://github.com/Sciederrick/python-edu/blob/main/capstone-project-header-image.jpg)
+<img src="https://github.com/Sciederrick/python-edu/blob/main/capstone-project-header-image.jpg" width="100%">
 
 # Project Brief: Expense Tracker in Python
 
