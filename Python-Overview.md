@@ -7,6 +7,7 @@ Python was created in the late 1980s by Guido van Rossum, a Dutch programmer, as
 
 He named the language after "Monty Python's Flying Circus," a British comedy show he enjoyed, aiming to reflect the fun and approachable nature he wanted the language to embody. Python gained popularity because of its simple syntax, making it accessible to beginners, while still being versatile enough for advanced users in fields like web development, data science, and automation. Over time, Python evolved into one of the most widely used programming languages, thanks to its readability, flexibility, and large supportive community.
 
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 Python is a dynamic, interpreted (bytecode-compiled) language. There are no type declarations of variables, parameters, functions, or methods in source code. 
 This makes the code short and flexible, and you lose the compile-time type checking of the source code. 
@@ -137,6 +138,10 @@ dir()
 **Notice:**
 - The Python Interpreter does lazy checks (it does not check every line of code from top to bottom)
   *This is one area where languages with a more verbose type system, like Java, have an advantage ... they can catch such errors at compile time (but of course you have to maintain all that type information ... it's a tradeoff). However, Python has type hints. For example, in the annotated function `def is_positive(n: int) -> bool:`. It helps IDE run checks to verify that your functions are called with the right argument types. They can even suggest and validate arguments as you edit code*
+
+**Lazy Evaluation vs. Syntax Checking:**
+Lazy evaluation applies only to execution: Python evaluates expressions as needed (like short-circuiting in if conditions). However, this doesn't mean that syntax errors will be ignored just because a block of code may not be executed.
+Syntax checking is done before execution: Python checks for proper syntax across the entire script, and even unreachable code must be syntactically correct.
 
 # Variable Names
 
