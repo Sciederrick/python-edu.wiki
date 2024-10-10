@@ -1,22 +1,6 @@
 # Python Overview
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github.com/Sciederrick/python-edu/blob/main/guido-van-rossum.webp" alt="Guido van Rossum" width="250">
-    </td>
-    <td>
-      Python was created in the late 1980s by Guido van Rossum, a Dutch programmer, as a successor to the ABC programming language, which had limitations in handling system tasks. Guido wanted to create a language that was easy to read and write while still powerful enough for various tasks. He began working on Python as a hobby project during the Christmas holidays of 1989 and released the first version, Python 0.9.0, in February 1991.
-
-      He named the language after "Monty Python's Flying Circus," a British comedy show he enjoyed, aiming to reflect the fun and approachable nature he wanted the language to embody. Python gained popularity because of its simple syntax, making it accessible to beginners, while still being versatile enough for advanced users in fields like web development, data science, and automation. Over time, Python evolved into one of the most widely used programming languages, thanks to its readability, flexibility, and large supportive community.
-    </td>
-  </tr>
-</table>
-
-<div style="float: left; margin-right: 20px;">
-    <img src="https://github.com/Sciederrick/python-edu/blob/main/guido-van-rossum.webp" alt="Guido van Rossum" width="250">
-</div>
-
+![Author of Python, Guido Van Rossum](https://github.com/Sciederrick/python-edu/blob/main/guido-van-rossum.webp)
 Python was created in the late 1980s by Guido van Rossum, a Dutch programmer, as a successor to the ABC programming language, which had limitations in handling system tasks. Guido wanted to create a language that was easy to read and write while still powerful enough for various tasks. He began working on Python as a hobby project during the Christmas holidays of 1989 and released the first version, Python 0.9.0, in February 1991.
 
 He named the language after "Monty Python's Flying Circus," a British comedy show he enjoyed, aiming to reflect the fun and approachable nature he wanted the language to embody. Python gained popularity because of its simple syntax, making it accessible to beginners, while still being versatile enough for advanced users in fields like web development, data science, and automation. Over time, Python evolved into one of the most widely used programming languages, thanks to its readability, flexibility, and large supportive community.
