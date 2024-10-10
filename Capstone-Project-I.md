@@ -25,6 +25,9 @@ This project will guide you through building a simple Python application that tr
 
 **Sample Code Snippet**
 
+<details>
+<summary>Click to expand</summary>
+
 ```Python
 import os
 
@@ -71,6 +74,8 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+</details>
 
 **Next Steps**
 - **Save to a file:** Implement a feature to save expenses to a file (`expenses.txt`) so that they persist between sessions.
