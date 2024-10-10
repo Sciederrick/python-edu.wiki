@@ -26,7 +26,7 @@ This project will guide you through building a simple Python application that tr
 **Sample Code Snippet**
 
 <details>
-<summary>Click to expand</summary>
+<summary>Stuck? Click to view example</summary>
 
 ```Python
 import os
@@ -99,6 +99,9 @@ if __name__ == "__main__":
 
 **Sample Code Snippet for File Handling:**
 
+<details>
+<summary>Stuck? Click to view example</summary>
+
 ```Python
 import os
 
@@ -131,6 +134,8 @@ if __name__ == "__main__":
     main()
 ```
 
+</details>
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Stage 3: Graphical User Interface (GUI) with Tkinter
@@ -150,6 +155,9 @@ if __name__ == "__main__":
 - Displaying tabular data in the GUI
 
 **Sample Code Snippet for Tkinter GUI:**
+
+<details>
+<summary>Stuck? Click to view example</summary>
 
 ```Python
 import tkinter as tk
@@ -208,6 +216,8 @@ summary_label.pack()
 
 root.mainloop()
 ```
+
+</details>
 
 **Next Steps:**
 - **Improve UI:** Add more UI elements like tables for displaying expenses, buttons for deleting expenses, and dropdowns for selecting categories.
