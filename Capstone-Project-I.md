@@ -1,3 +1,5 @@
+![](https://github.com/Sciederrick/python-edu/blob/main/capstone-project-header-image.jpg)
+
 # Project Brief: Expense Tracker in Python
 
 **Project Overview:**
