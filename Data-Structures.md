@@ -729,3 +729,31 @@ Given an array of integers arr, return true if the number of occurrences of each
 
 -1000 <= arr[i] <= 1000
 
+## 5. Set
+A set is an unordered collection with no duplicate elements.
+
+Curly braces or the [set()](https://docs.python.org/3/library/stdtypes.html#set) function can be used to create sets. Note: to create an empty set you have to use set(), not {}; the latter creates an empty dictionary.
+
+```Python
+basket = {'apple', 'orange', 'apple', 'pear', 'orange', 'banana'}
+print(basket)                      # show that duplicates have been removed
+
+'orange' in basket                 # fast membership testing
+
+'crabgrass' in basket
+
+
+# Demonstrate set operations on unique letters from two words
+
+a = set('abracadabra')
+b = set('alacazam')
+a                                  # unique letters in a
+
+a - b                              # letters in a but not in b
+
+a | b                              # letters in a or b or both
+
+a & b                              # letters in both a and b
+
+a ^ b                              # letters in a or b but not both
+```
