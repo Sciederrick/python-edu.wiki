@@ -2,6 +2,12 @@
 
 ![Course Intro Image](https://github.com/Sciederrick/python-edu/blob/main/flask-intro.png)
 
+Flask, the micro-framework for Python, was developed by Armin Ronacher and was first released in April 2010. It emerged as a lightweight solution that integrates the Werkzeug WSGI toolkit and the Jinja2 template engine, allowing developers to create web applications with minimal dependencies on external libraries[1](https://kinsta.com/blog/flask-vs-django/)[2](https://www.intellectsoft.net/blog/flask-vs-django/)[5](https://hackr.io/blog/flask-vs-django). Flask's design philosophy emphasizes simplicity and flexibility, making it particularly appealing for small to medium-sized applications.
+
+The founder, on the Real Python Podcast, still sees it as a shipping tool. Helping developers focus on creativity and let Flask focus on the runtime.
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 - [Installation instructions](https://flask.palletsprojects.com/en/3.0.x/installation/)
 - [Use dotenv for easier env management](https://flask.palletsprojects.com/en/3.0.x/cli/#dotenv)
 - [Quickstart](https://flask.palletsprojects.com/en/3.0.x/quickstart/)
