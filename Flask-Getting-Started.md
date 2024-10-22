@@ -1,5 +1,7 @@
 # FLASK
 
+![Course Intro Image](https://github.com/Sciederrick/python-edu/blob/main/flask-intro.png)
+
 - [Installation instructions](https://flask.palletsprojects.com/en/3.0.x/installation/)
 - [Use dotenv for easier env management](https://flask.palletsprojects.com/en/3.0.x/cli/#dotenv)
 - [Quickstart](https://flask.palletsprojects.com/en/3.0.x/quickstart/)
