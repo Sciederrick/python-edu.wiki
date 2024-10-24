@@ -340,3 +340,100 @@ def index():
     resp.set_cookie('username', 'the username')
     return resp
 ```
+
+**Redirects and Errors**
+
+```Python
+from flask import abort, redirect, url_for
+
+@app.route('/')
+def index():
+    return redirect(url_for('login'))
+
+@app.route('/login')
+def login():
+    abort(401)
+    this_is_never_executed()
+```
+
+Customizing an error page:
+
+```Python
+from flask import render_template
+
+@app.errorhandler(404)
+def page_not_found(error):
+    return render_template('page_not_found.html'), 404
+```
+
+**How Flask handles responses**
+
+- Return value from a view function (*function tied to a route*) is automatically converted into a response object.
+- If a string, a `string` as response body with `200 OK` status and `text/html` mimetype
+- If a dict or list, response object is created using `jsonify()`
+- If a tuple, it has to be in the form:
+    - `(response, status)`
+    - `(response, headers)`
+    - `(response, status, headers)`
+- If an iterator or generator returning strings or bytes, its treated as a streaming response.
+
+To modify the reponse object, use `make_response()`
+
+```Python
+from flask import make_response
+
+@app.errorhandler(404)
+def not_found(error):
+    resp = make_response(render_template('error.html'), 404)
+    resp.headers['X-Something'] = 'A value'
+    return resp
+```
+
+**Sessions**
+
+- Allows you to store information from one request to the next.
+- Implemented on top of cookies and signs the cookies cryptographically (*secure*)
+- To use sessions, you have to set a secret key.
+
+```Python
+from flask import session
+
+# Set the secret key to some random bytes. Keep this really secret!
+app.secret_key = b'_5#y2L"F4Q8z\n\xec]/'
+
+@app.route('/')
+def index():
+    if 'username' in session:
+        return f'Logged in as {session["username"]}'
+    return 'You are not logged in'
+
+@app.route('/login', methods=['GET', 'POST'])
+def login():
+    if request.method == 'POST':
+        session['username'] = request.form['username']
+        return redirect(url_for('index'))
+    return '''
+        <form method="post">
+            <p><input type=text name=username>
+            <p><input type=submit value=Login>
+        </form>
+    '''
+
+@app.route('/logout')
+def logout():
+    # remove the username from the session if it's there
+    session.pop('username', None)
+    return redirect(url_for('index'))
+```
+
+To quickly generate a value for `Flask.secret_key(or SECRET_KEY)`
+
+```bash
+python -c 'import secrets; print(secrets.token_hex())'
+```
+
+**Message Flashing**
+
+- Use `flash()` to flash a message. (for user feedback)
+- Use `get_flashed_messages()` to get hold of the messages.
+
