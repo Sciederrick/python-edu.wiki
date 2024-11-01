@@ -30,8 +30,8 @@ The choice you make will impact the memory-efficiency of your algorithm.
 
 Common Modes:
 
-"r": Read (default) - Opens a file for reading; an error occurs if the file doesn’t exist.
-"w": Write - Opens a file for writing, creating it if it doesn’t exist. It overwrites the file if it exists.
-"a": Append - Opens a file for writing; adds to the end without overwriting.
-"r+": Read and Write - Allows both reading and writing in the same file.
-"b": Binary - Add to any mode to handle binary files like images (e.g., "rb" for binary read).
+- "r": Read (default) - Opens a file for reading; an error occurs if the file doesn’t exist.
+- "w": Write - Opens a file for writing, creating it if it doesn’t exist. It overwrites the file if it exists.
+- "a": Append - Opens a file for writing; adds to the end without overwriting.
+- "r+": Read and Write - Allows both reading and writing in the same file.
+- "b": Binary - Add to any mode to handle binary files like images (e.g., "rb" for binary read).
