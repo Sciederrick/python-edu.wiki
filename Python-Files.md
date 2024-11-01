@@ -28,20 +28,10 @@ The choice you make will impact the memory-efficiency of your algorithm.
   f.close()
 ```
 
-    #!/usr/bin/python3
-    
-    # import modules used here -- sys is a very standard one
-    import sys
-    
-    
-    # Gather our code in a main() function
-    def main():
-        print("Hello there", sys.argv[1])
-        # Command line args are in sys.argv[1], sys.argv[2] ...
-        # sys.argv[0] is the script name itself and can be ignored
-    
-    
-    # Standard boilerplate to call the main() function to begin
-    # the program.
-    if __name__ == "__main__":
-        main()
+Common Modes:
+
+"r": Read (default) - Opens a file for reading; an error occurs if the file doesn’t exist.
+"w": Write - Opens a file for writing, creating it if it doesn’t exist. It overwrites the file if it exists.
+"a": Append - Opens a file for writing; adds to the end without overwriting.
+"r+": Read and Write - Allows both reading and writing in the same file.
+"b": Binary - Add to any mode to handle binary files like images (e.g., "rb" for binary read).
